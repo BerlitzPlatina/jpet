@@ -1,0 +1,7 @@
+{
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.project.outputPath": "target/classes",
+    "java.project.testOutputPath": "target/test-classes",
+    "java.import.gradle.enabled": false,
+    "java.import.maven.enabled": true
+}
